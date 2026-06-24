@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Logs
+*.log
+converter.log
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+
+# Agent files
+.agents/
